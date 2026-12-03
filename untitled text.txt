@@ -16,8 +16,6 @@ What they said they added in R1.8 is not actually in the manuscript
 
 R1.7 is addressed
 
-No mentioning of SOM7
-
 R1.9
 
 R1.10
